@@ -1,0 +1,2 @@
+Please put the content of hands on session in this directory.
+
